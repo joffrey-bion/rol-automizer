@@ -4,3 +4,5 @@
 # Proper line endings for platform-specific scripts
 *.sh text eol=lf
 *.bat text eol=crlf
+
+gradlew text eol=lf
